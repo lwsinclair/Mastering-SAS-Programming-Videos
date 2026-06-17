@@ -1,0 +1,7 @@
+                                               Formatted admin department                                               
+
+  Obs  empid   name   salary        DOJ
+    1      1  RICK   $623.30  02APR2001
+    2      3  MIKE   $611.50  21OCT2000
+    3      6  TUSAR  $578.60  01MAR2009
+

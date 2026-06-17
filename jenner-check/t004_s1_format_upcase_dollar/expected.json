@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T05:35:45.988833+00:00",
+  "_captured_run_id": "r_019ed41416bf7d128d021c9f105ae06e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA admindept",
+    "NOTE: Read 3 rows from DATALINES.",
+    "NOTE: Wrote admindept (3 rows, 4 columns).",
+    "NOTE: DATA format_set2"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

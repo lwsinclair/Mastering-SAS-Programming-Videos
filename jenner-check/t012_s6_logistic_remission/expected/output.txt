@@ -1,0 +1,39 @@
+                                     
+---------------------------  --------
+Number of Observations Read        12
+Number of Observations Used        12
+
+            Response Profile            
+   Probability modeled is Remiss='1'    
+
+Ordered Value  Remiss    Total Frequency
+-------------  --------  ---------------
+            1  0                       6
+            2  1                       6
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: Remiss
+
+Criterion     Value
+---------  --------
+AIC          17.162
+-2 Log L     13.162
+SC           18.131
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   -2.7714          1.7909           2.3948      0.1217
+Li           2.4881          1.5579           2.5507      0.1102
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+Li                12.038              0.568            255.049
+

@@ -1,0 +1,10 @@
+       State   totalpop
+------------  ---------
+UttarPradesh  1,990,000
+ West Bengal  1,340,000
+  Tamil Nadu  1,140,000
+   Karnataka  1,050,000
+   Telangana  1,030,000
+   Rajasthan  1,030,000
+     Gujarat    810,000
+      Punjab    750,000

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T05:35:44.716867+00:00",
+  "_captured_run_id": "r_019ed41411c471709fa788ce9d9af73e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA Customer",
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: Wrote Customer (5 rows, 3 columns).",
+    "NOTE: DATA Sales"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

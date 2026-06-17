@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_s3_macro_conditional_scan",
+  "source_file": "Section 3/Mastering SAS Section3.sas",
+  "source_blob_sha": "099efb5de3f5caf61cb48e432862fb7831fdedea",
+  "source_commit": "48bf4b08fce4a94310a7797c23cf8f67937d0e24",
+  "tier": "real_data",
+  "notes": "Section 3 macro programming: the %Output macro's %IF/%ELSE conditional logic plus %UPCASE(%SCAN(&VAR,n)) title generation feeding PROC MEANS. Mock electronic_order rows substitute the xlsx libref."
+}

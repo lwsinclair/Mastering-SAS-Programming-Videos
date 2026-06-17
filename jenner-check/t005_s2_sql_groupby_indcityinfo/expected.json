@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T05:35:47.656591+00:00",
+  "_captured_run_id": "r_019ed4141c727942bba96d1f700ea1f4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA indcityinfo",
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: Wrote indcityinfo (10 rows, 4 columns).",
+    "NOTE: PROC SQL"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

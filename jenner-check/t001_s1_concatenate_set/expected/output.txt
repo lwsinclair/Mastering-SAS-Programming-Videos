@@ -1,0 +1,10 @@
+                                        Concatenated order and customer details                                         
+
+  Obs  order_id  cust_name  total_val
+    1       123  ALLEN           5000
+    2       456  SMITH           4000
+    3       789  JOHN            3000
+    4       234  Andy               .
+    5       345  Rusell             .
+    6       567  John               .
+

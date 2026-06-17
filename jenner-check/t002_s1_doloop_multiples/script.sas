@@ -1,0 +1,10 @@
+Data multiply (drop=i);
+multiple = 0;
+Do i=1 to 20;
+  multiple + 5;
+  output;
+end;
+run;
+proc print data=multiply;
+title 'Multiples of 5 up to 100';
+run;

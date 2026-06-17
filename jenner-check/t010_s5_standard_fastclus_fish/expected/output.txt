@@ -1,0 +1,33 @@
+
+                                                 The FASTCLUS Procedure                                                 
+                                   Replace=FULL  Radius=0  Maxclusters=3  Maxiter=100                                   
+
+                                                    Cluster Summary                                                     
+
+Cluster     Frequency        RMS Std   Maximum Distance        Nearest       Centroid
+                           Deviation          from Seed        Cluster       Distance
+--------------------------------------------------------------------------------
+1                   1         0.0000             0.0000              2         3.0271
+2                   7         0.7140             1.7245              3         2.7885
+3                   4         0.5023             1.4300              2         2.7885
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+------------------------------------------------------------
+Height             1.0000       0.6530       0.5735       1.3449
+Length1            1.0000       0.5231       0.7264       2.6545
+Width              1.0000       0.8689       0.2450       0.3245
+Weight             1.0000       0.4906       0.7593       3.1545
+
+Overall R-Squared: 0.653127
+Pseudo F Statistic: 8.4731
+
+                                                     Cluster Means                                                      
+
+Cluster            Height        Length1          Width         Weight
+----------------------------------------------------------------------
+1                 -2.2444         0.6724         1.4457         0.7877
+2                  0.4983         0.5853         0.1848         0.5793
+3                 -0.3109        -1.1924        -0.6848        -1.2108
+

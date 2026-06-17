@@ -1,0 +1,8 @@
+{
+  "bundle": "t010_s5_standard_fastclus_fish",
+  "source_file": "Section 5/Mastering SAS Section5.sas",
+  "source_blob_sha": "ceef7c974bc90c1de701bcee66986067d8ca43b3",
+  "source_commit": "48bf4b08fce4a94310a7797c23cf8f67937d0e24",
+  "tier": "real_data",
+  "notes": "Section 5 k-means workflow: PROC STANDARD (mean=0 std=1) then PROC FASTCLUS, on fish data (inline rows from the repo's fish_data-training.csv) exactly as the section standardizes before clustering."
+}

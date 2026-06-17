@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_s2_sql_groupby_indcityinfo",
+  "source_file": "Section 2/Mastering SAS Section2.sas",
+  "source_blob_sha": "3f9cd68e96eb31b8ae6353999eeb13765848d62a",
+  "source_commit": "48bf4b08fce4a94310a7797c23cf8f67937d0e24",
+  "tier": "real_data",
+  "notes": "Section 2 PROC SQL GROUP BY with SUM aggregate + comma16. format + ORDER BY, against indcityinfo (loaded inline from the repo's own indcityinfo.csv rows)."
+}

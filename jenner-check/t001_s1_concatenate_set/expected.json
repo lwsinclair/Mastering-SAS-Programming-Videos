@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T05:35:41.765346+00:00",
+  "_captured_run_id": "r_019ed41405fb78329b1aeee7b125a0ba",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA orddetails",
+    "NOTE: Read 3 rows from DATALINES.",
+    "NOTE: Wrote orddetails (3 rows, 3 columns).",
+    "NOTE: DATA custdetails"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

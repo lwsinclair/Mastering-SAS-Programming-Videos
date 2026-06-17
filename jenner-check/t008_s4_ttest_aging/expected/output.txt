@@ -1,0 +1,17 @@
+         The TTEST Procedure          
+           Variable:  days            
+
+       N      Mean   Std Dev   Std Err
+--------  --------  --------  --------
+       2    7.0000    1.4142    1.0000
+
+Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+-------------  --------  -------------  ----------------  --------  ----------------
+      -5.7062    7.0000        19.7062            0.6310    1.4142           45.1278
+
+       H0: Mean = 6.0       
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+       1      1.00    0.5000
+

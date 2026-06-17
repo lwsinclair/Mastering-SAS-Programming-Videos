@@ -1,0 +1,8 @@
+{
+  "bundle": "t011_s6_reg_housing",
+  "source_file": "Section 6/Mastering SAS Section6.sas",
+  "source_blob_sha": "933099a11f197bc548fd19242a87e3702cb8a70a",
+  "source_commit": "48bf4b08fce4a94310a7797c23cf8f67937d0e24",
+  "tier": "real_data",
+  "notes": "Section 6 PROC REG simple linear regression of selling price on living space, on housing rows from the repo's regression data.csv."
+}

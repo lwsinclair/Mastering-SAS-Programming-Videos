@@ -1,0 +1,8 @@
+{
+  "bundle": "t009_s4_anova_clover",
+  "source_file": "Section 4/Mastering SAS Section4.sas",
+  "source_blob_sha": "85c5ce554cd1b06675b6885f82d3d1e7aa96257b",
+  "source_commit": "48bf4b08fce4a94310a7797c23cf8f67937d0e24",
+  "tier": "real_data",
+  "notes": "Section 4 PROC ANOVA on the Red Clover nitrogen dataset read with @@ double-trailing input. Verbatim from the script."
+}

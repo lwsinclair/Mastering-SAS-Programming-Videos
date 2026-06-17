@@ -1,0 +1,13 @@
+Student Name  Age in years
+------------  ------------
+        Amir          13.0
+       Diana          11.0
+       Fiona          13.0
+        Ivan          11.0
+       Marco          12.0
+       Nadia          13.0
+       Priya          12.0
+       Quinn          13.0
+        Rosa          11.0
+      Carlos          12.0
+      Hannah          12.0

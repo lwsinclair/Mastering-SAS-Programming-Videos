@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T05:35:55.557084+00:00",
+  "_captured_run_id": "r_019ed4142afa7b32b78fd2f754a89025",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA aging",
+    "NOTE: Read 2 rows from DATALINES.",
+    "NOTE: Wrote aging (2 rows, 2 columns).",
+    "NOTE: PROC TTEST data=aging"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,14 @@
+                                         Nitrogen Content of Red Clover Plants                                          
+
+
+Dependent Variable: nitrogen
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+strain                   5        847.0467        169.4093      14.37     0.0000
+Error                   24        282.9280         11.7887          .          .
+Corrected Total         29       1129.9747                          .          .
+
+R-Square: 0.7496  Root MSE: 3.4335  Mean: 19.8867
+
+

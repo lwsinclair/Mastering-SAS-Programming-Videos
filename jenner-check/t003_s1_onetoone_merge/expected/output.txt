@@ -1,0 +1,10 @@
+                                         One-to-one merge of customer and sales                                         
+
+  Obs  orderid  sales  product  customername  pincode
+    1        1   5000  Camera   Mike           560035
+    2        2   6000  TV       Rusell         560045
+    3        3   4000  Fridge   Adam           560078
+    4        4   8000  Laptop   Gary           560075
+    5        5   7000  Desktop  Steve          560076
+    6        6      .           Craig          560035
+

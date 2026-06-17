@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_s1_doloop_multiples",
+  "source_file": "Section 1/Mastering SAS Section1.sas",
+  "source_blob_sha": "8179102beb8e4f3c38107e50196bbca28829e080",
+  "source_commit": "48bf4b08fce4a94310a7797c23cf8f67937d0e24",
+  "tier": "real_data",
+  "notes": "Section 1 iterative DO loop with sum statement producing multiples of 5; PROC PRINT of the result. Verbatim from the script."
+}
